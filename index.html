@@ -3,155 +3,888 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tamires Guarizzo | Desenvolvedora</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Portfólio de Tamires Guarizzo - Desenvolvedora em formação.">
+    <title>Tamires Guarizzo | Portfólio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
 </head>
 <body>
-    <header>
-        <div class="container">
-            <div class="logo">TG</div>
-            <nav>
-                <ul>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#formacao">Formação</a></li>
-                    <li><a href="#projetos">Projetos</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
 
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1>Tamires Guarizzo</h1>
-                    <h2>Desenvolvedora em Formação</h2>
-                    <p>Cursando 2º período de Desenvolvimento de Sistemas no SENAI</p>
-                </div>
-                <div class="hero-image">
+<header class="header">
+    <nav class="navbar">
+        <a href="#inicio" class="logo">
+            Tamires<span>.</span>
+        </a>
 
-                    <img src="/fotos/segunda.jpeg" alt="Tamires Guarizzo" class="profile-photo">
-                    
-                    </div>
-                </div>
+        <button class="menu-button" id="menuButton" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li>
+                <a href="#inicio">Início</a>
+            </li>
+
+            <li>
+                <a href="#sobre">Sobre</a>
+            </li>
+
+            <li>
+                <a href="#habilidades">Habilidades</a>
+            </li>
+
+            <li>
+                <a href="#projetos">Projetos</a>
+            </li>
+
+            <li>
+                <a href="#contato">Contato</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-background"></div>
+
+        <div class="hero-content reveal">
+
+            <p class="hero-introduction">
+                Olá, eu sou
+            </p>
+
+            <h1>
+                Tamires
+                <span>Guarizzo</span>
+            </h1>
+
+            <h2>
+                Desenvolvedora em formação
+            </h2>
+
+            <p class="hero-description">
+                Estudante de tecnologia apaixonada por aprender,
+                desenvolver projetos e transformar ideias em
+                experiências digitais.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projetos" class="button button-primary">
+                    Ver meus projetos
+                </a>
+
+                <a href="https://github.com/tamis28" target="_blank" rel="noopener noreferrer"
+                    class="button button-secondary">
+                    GitHub ↗
+                </a>
+
+                <a href="https://www.instagram.com/_tami.guarizzo_/" target="_blank"
+                    rel="noopener noreferrer" class="button button-secondary">
+                    Instagram ↗
+                </a>
+
             </div>
+
+            <div class="hero-social">
+
+                <a href="https://github.com/tamis28" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <span>•</span>
+
+                <a href="#contato">
+                    Contato
+                </a>
+
+            </div>
+
         </div>
+
+
+        <div class="hero-profile reveal">
+
+            <div class="profile-circle">
+
+                <img id="profileImage" src="imagens/tamires.jpg" alt="Foto de Tamires Guarizzo"
+                    onerror="this.onerror=null; this.src='https://github.com/tamis28.png';">
+
+            </div>
+
+            <div class="profile-decoration decoration-one"></div>
+
+            <div class="profile-decoration decoration-two"></div>
+
+            <div class="profile-card">
+
+                <span class="profile-card-number">
+                    01
+                </span>
+
+                <div>
+                    <strong>Portfólio</strong>
+                    <small>Desenvolvimento</small>
+                </div>
+
+            </div>
+
+        </div>
+
     </section>
 
-    <section id="sobre" class="about">
-        <div class="container">
-            <h2>Sobre Mim</h2>
-            <div class="about-content">
-                <p>Olá! Me chamo Tamires Guarrizzo, atualmente tenho 16 anos, estudo na
-                escola SESI de Amparo 356, estou cursando Senai em
-                desenvolvimento de sistema, também trabalho como
-                monitora no buffet Hatimbum aqui em Amparo. Me dou muito bem com
-                crianças e gostaria do trabalhar com isso, mas meu sonho é cursar e
-                me formar em Zootecnia.</p>
-                <p>Desde pequena sempre fui bem ativa, não parava por nada, já fiz
-                ballet, ginastica, vôlei, sapateado, e patins. Sempre experimentando
-                coisas novas e aberto a novos desafios e oportunidades para expandir meu conhecimento.</p>
-            </div>
-        
-        <div class = img>
-                <img src="volei.jpeg" width="300" height="280" >
-                <img src="eu.jpeg" width="300" height="280">                
-                <img src="WhatsApp Image 2025-09-22 at 08.04.58.jpeg" width="300" height="280" >
-                </div>
-    </section>
+    <section class="section about" id="sobre">
 
-    <section id="formacao" class="about">
-        <div class="container">
-            <h2>Formação</h2>
-            <div class="about-content">
-                <p>Estou cursando o <strong>2º do Ensino Média</strong>.</p>
-                <p>Cursando <strong>Desenvolvimento de Sistemas</strong> no Senai.</p>
-                <p>Curso de <strong>Power Bi</strong>.</p>
+        <div class="section-heading reveal">
+
+            <div class="section-number">
+                01
             </div>
+
+            <div>
+                <span>CONHEÇA MAIS</span>
+                <h2>Sobre mim</h2>
+            </div>
+
         </div>
-    </section>
 
-    <section id="projetos" class="projects">
-        <div class="container">
-            <h2>Meus Projetos</h2>
-            <div class="projects-grid">
-                <!-- Projeto 1 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="Bibliosesi.png" alt="Biblioteca">
-                    </div>
-                    <div class="project-info">
-                        <h3>Bibliosesi</h3>
-                        <p>Biblioteca Virtual SESI</p>
-                        <div class="project-links"></div>
-                    </div>
-                </div>
 
-                <!-- Projeto 2 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="0b1768f7-a472-43dd-bb9d-be351a8af1f7.jpg" alt="Anti-misoginia">
-                    </div>
-                    <div class="project-info">
-                        <h3>Projeto Anti-Misoginia</h3>
-                        <p>Projeto da Anti-Misoginia SESI</p>
-                        <div class="project-links"></div>
-                    </div>
-                </div>
+        <div class="about-grid">
 
-                <!-- Projeto 3 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="WhatsApp Image 2025-09-01 at 16.37.44.jpeg" alt="Cadeira">
-                    </div>
-                    <div class="project-info">
-                        <h3>Cadeira dos Simpsons</h3>
-                        <p>Cadeira de empreendedorismo</p>
-                        <div class="project-links"></div>
-                    </div>
-                </div>
-                
-    </section>
+            <div class="about-main reveal">
 
-    <section id="skills" class="about">
-        <div class="container">
-            <h2>Skills</h2>
-            <div class="about-content">
-                <div class = "justify-text">
-                <p>. Power Bi.</p>
-                <p>. Jogo no voléi Amparo.</p>
-                <p>. Aula de voléi para crianças.</p>
-                <p>. Trabanho em grupo.</p>
-                <p>. Comunicação.</p>
-                <p>. Adaptação.</p>
-                </div>
+                <p class="about-highlight">
+                    Tecnologia, criatividade e vontade de aprender.
+                </p>
+
+                <p>
+                    Meu nome é <strong>Tamires Guarizzo</strong> e sou
+                    estudante da área de Desenvolvimento de Sistemas.
+                </p>
+
+                <p>
+                    Ao longo da minha formação, venho desenvolvendo
+                    projetos para colocar em prática meus conhecimentos
+                    em programação, desenvolvimento web, banco de dados
+                    e outras tecnologias.
+                </p>
+
+                <p>
+                    Este portfólio reúne alguns dos projetos que fazem
+                    parte da minha jornada de aprendizado e evolução
+                    na tecnologia.
+                </p>
+
+                <a href="https://github.com/tamis28" target="_blank"
+                    rel="noopener noreferrer" class="text-link">
+                    Conheça meu GitHub →
+                </a>
+
             </div>
+
+
+            <div class="about-cards">
+
+                <div class="about-card reveal">
+
+                    <span>01</span>
+
+                    <h3>Aprendizado</h3>
+
+                    <p>
+                        Sempre buscando aprender novas tecnologias
+                        e melhorar minhas habilidades.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card reveal">
+
+                    <span>02</span>
+
+                    <h3>Projetos</h3>
+
+                    <p>
+                        Desenvolvimento de projetos acadêmicos
+                        e pessoais para praticar programação.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card reveal">
+
+                    <span>03</span>
+
+                    <h3>Tecnologia</h3>
+
+                    <p>
+                        Interesse por desenvolvimento de sistemas
+                        e criação de soluções digitais.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card reveal">
+
+                    <span>04</span>
+
+                    <h3>Evolução</h3>
+
+                    <p>
+                        Cada projeto representa uma nova etapa
+                        na minha evolução como desenvolvedora.
+                    </p>
+
+                </div>
+
+            </div>
+
         </div>
+
     </section>
 
-    <section id="contato" class="contact">
-        <div class="container">
-            <h2>Contato</h2>
-            <div class="contact-info">
-                <p><i class="fas fa-envelope"></i> <a href="mailto:tamiresg9.g@gmail.com">tamiresg9@gmail.com</a></p>
-                <p><i class="fas fa-phone"></i> <a href="tel:19996062340">(19) 99606-2340</a></p>
+    <section class="section skills" id="habilidades">
+
+        <div class="section-heading reveal">
+
+            <div class="section-number">
+                02
             </div>
-            <div class="social-links">
-                <a href="https://github.com/tamis28" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-                <a href="https://www.instagram.com/_tami.guarizzo_/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+
+            <div>
+                <span>TECNOLOGIAS</span>
+                <h2>Habilidades</h2>
             </div>
+
         </div>
+
+
+        <div class="skills-list">
+
+            <div class="skill-item reveal">
+
+                <div class="skill-number">01</div>
+
+                <div class="skill-content">
+
+                    <h3>HTML</h3>
+
+                    <p>
+                        Estruturação e desenvolvimento de páginas web.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="skill-item reveal">
+
+                <div class="skill-number">02</div>
+
+                <div class="skill-content">
+
+                    <h3>CSS</h3>
+
+                    <p>
+                        Criação de interfaces responsivas e estilizadas.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="skill-item reveal">
+
+                <div class="skill-number">03</div>
+
+                <div class="skill-content">
+
+                    <h3>JavaScript</h3>
+
+                    <p>
+                        Lógica, interatividade e funcionalidades para aplicações.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="skill-item reveal">
+
+                <div class="skill-number">04</div>
+
+                <div class="skill-content">
+
+                    <h3>Git & GitHub</h3>
+
+                    <p>
+                        Controle de versão e gerenciamento de projetos.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="skill-item reveal">
+
+                <div class="skill-number">05</div>
+
+                <div class="skill-content">
+
+                    <h3>Banco de Dados</h3>
+
+                    <p>
+                        Organização, armazenamento e manipulação de dados.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="skill-item reveal">
+
+                <div class="skill-number">06</div>
+
+                <div class="skill-content">
+
+                    <h3>Desenvolvimento</h3>
+
+                    <p>
+                        Construção de aplicações através da programação.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </section>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Tamires Guarizzo</p>
-        </div>
-    </footer>
 
-    <script src="script.js"></script>
+    <!-- PROJETOS -->
+
+    <section class="section projects-section" id="projetos">
+
+        <div class="section-heading reveal">
+
+            <div class="section-number">
+                03
+            </div>
+
+            <div>
+                <span>MEU TRABALHO</span>
+                <h2>Projetos</h2>
+            </div>
+
+        </div>
+
+
+        <div class="projects-introduction reveal">
+
+            <p>
+                Alguns dos projetos que desenvolvi durante
+                minha jornada de aprendizado em tecnologia.
+            </p>
+
+            <a href="https://github.com/tamis28" target="_blank"
+                rel="noopener noreferrer" class="text-link">
+                Ver todos no GitHub →
+            </a>
+
+        </div>
+
+
+        <div class="projects-grid">
+
+
+            <!-- PROJETO 01 -->
+
+            <article class="project-card project-featured reveal">
+
+                <div class="project-image">
+
+                    <a href="https://github.com/tamis28/Bibliosesi"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="imagens/Bibliosesi.jpeg" alt="Bibliosesi">
+
+                    </a>
+
+                    <div class="project-number-large">
+                        01
+                    </div>
+
+                    <div class="project-overlay">
+
+                        <a href="https://github.com/tamis28/Bibliosesi"
+                            target="_blank" rel="noopener noreferrer">
+                            Ver projeto ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <div class="project-top">
+
+                        <span class="project-number">
+                            01
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Projeto Bibliosesi
+                    </h3>
+
+                    <p>
+                        Projeto desenvolvido para facilitar o acesso à biblioteca do SESI,
+                        permitindo consultar livros, visualizar informações, acompanhar
+                        empréstimos e explorar conteúdos relacionados à leitura.
+                    </p>
+
+                    <div class="project-tech">
+
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Flutter</span>
+                        <span>Node.js</span>
+                        <span>Prisma</span>
+
+                    </div>
+
+                    <a href="https://github.com/tamis28/Bibliosesi"
+                        target="_blank" rel="noopener noreferrer"
+                        class="project-link">
+
+                        Ver projeto
+                        <span>↗</span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJETO 02 -->
+
+            <article class="project-card reveal">
+
+                <div class="project-image">
+
+                    <a href="https://tamis28.github.io/atividade_cafeteria/"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="imagens/cafeteria.jpeg" alt="Cafeteria Aroma">
+
+                    </a>
+
+                    <div class="project-number-large">
+                        02
+                    </div>
+
+                    <div class="project-overlay">
+
+                        <a href="https://tamis28.github.io/atividade_cafeteria/"
+                            target="_blank" rel="noopener noreferrer">
+
+                            Ver projeto ↗
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <div class="project-top">
+
+                        <span class="project-number">
+                            02
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Cafeteria Aroma
+                    </h3>
+
+                    <p>
+                        Site de uma cafeteria desenvolvido com uma interface moderna e responsiva,
+                        apresentando informações sobre o estabelecimento, cardápio, produtos,
+                        galeria e formulário de contato.
+                    </p>
+
+                    <div class="project-tech">
+
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <a href="https://tamis28.github.io/atividade_cafeteria/"
+                        target="_blank" rel="noopener noreferrer"
+                        class="project-link">
+
+                        Ver projeto
+                        <span>↗</span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJETO 03 -->
+
+            <article class="project-card reveal">
+
+                <div class="project-image">
+
+                    <a href="https://tamis28.github.io/Pedra-Papel-Tesoura-Evolu-o-/"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="imagens/ppt.jpeg"
+                            alt="Pedra, Papel e Tesoura">
+
+                    </a>
+
+                    <div class="project-number-large">
+                        03
+                    </div>
+
+                    <div class="project-overlay">
+
+                        <a href="https://tamis28.github.io/Pedra-Papel-Tesoura-Evolu-o-/"
+                            target="_blank" rel="noopener noreferrer">
+
+                            Ver projeto ↗
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <div class="project-top">
+
+                        <span class="project-number">
+                            03
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Pedra, Papel e Tesoura — Evolução
+                    </h3>
+
+                    <p>
+                        Jogo interativo de Pedra, Papel e Tesoura desenvolvido para praticar
+                        lógica de programação e JavaScript, permitindo ao usuário jogar contra
+                        o computador de forma simples e dinâmica.
+                    </p>
+
+                    <div class="project-tech">
+
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <a href="https://tamis28.github.io/Pedra-Papel-Tesoura-Evolu-o-/"
+                        target="_blank" rel="noopener noreferrer"
+                        class="project-link">
+
+                        Ver projeto
+                        <span>↗</span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJETO 04 -->
+
+            <article class="project-card reveal">
+
+                <div class="project-image">
+
+                    <a href="https://tamis28.github.io/Consumo-de--gua/"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="imagens/cnsa.jpeg"
+                            alt="Consumo de água">
+
+                    </a>
+
+                    <div class="project-number-large">
+                        04
+                    </div>
+
+                    <div class="project-overlay">
+
+                        <a href="https://tamis28.github.io/Consumo-de--gua/"
+                            target="_blank" rel="noopener noreferrer">
+
+                            Ver projeto ↗
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <div class="project-top">
+
+                        <span class="project-number">
+                            04
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Consumo de Água
+                    </h3>
+
+                    <p>
+                        Aplicação desenvolvida para auxiliar no acompanhamento do consumo diário
+                        de água, permitindo registrar informações e visualizar os dados de forma
+                        organizada e intuitiva.
+                    </p>
+
+                    <div class="project-tech">
+
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <a href="https://tamis28.github.io/Consumo-de--gua/"
+                        target="_blank" rel="noopener noreferrer"
+                        class="project-link">
+
+                        Ver projeto
+                        <span>↗</span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJETO 05 -->
+
+            <article class="project-card reveal">
+
+                <div class="project-image">
+
+                    <a href="https://tamis28.github.io/Caminhadas-x-calorias/"
+                        target="_blank" rel="noopener noreferrer">
+
+                        <img src="imagens/cmh.jpeg"
+                            alt="Caminhadas x Calorias">
+
+                    </a>
+
+                    <div class="project-overlay">
+
+                        <a href="https://tamis28.github.io/Caminhadas-x-calorias/"
+                            target="_blank" rel="noopener noreferrer">
+
+                            Ver projeto ↗
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <div class="project-top">
+                        <span class="project-number">
+                            05
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Caminha+
+                    </h3>
+
+                    <p>
+                        Aplicação para registro e acompanhamento de caminhadas, permitindo informar
+                        distância, peso, partida e chegada, além de estimar o gasto calórico com base
+                        nos dados registrados.
+                    </p>
+
+                    <div class="project-tech">
+
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <a href="https://tamis28.github.io/Caminhadas-x-calorias/"
+                        target="_blank" rel="noopener noreferrer"
+                        class="project-link">
+
+                        Ver projeto
+                        <span>↗</span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="github-section">
+
+        <div class="github-content">
+
+            <div>
+
+                <span class="github-label">
+                    ME ENCONTRE NO GITHUB
+                </span>
+
+                <h2>
+                    Veja mais do meu
+                    <span>trabalho.</span>
+                </h2>
+
+                <p>
+                    Confira meus repositórios, projetos e acompanhe
+                    minha evolução como desenvolvedora.
+                </p>
+
+            </div>
+
+
+            <a href="https://github.com/tamis28"
+                target="_blank" rel="noopener noreferrer"
+                class="github-button">
+
+                <span>Visitar GitHub</span>
+                <strong>↗</strong>
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="contact" id="contato">
+
+        <div class="contact-content reveal">
+
+            <div class="section-number">
+                04
+            </div>
+
+            <span class="contact-label">
+                ENTRE EM CONTATO
+            </span>
+
+            <h2>
+                Vamos conversar?
+            </h2>
+
+            <p>
+                Você pode acompanhar meu trabalho através do GitHub
+                e entrar em contato comigo através das minhas redes.
+            </p>
+
+            <div class="contact-buttons">
+
+                <a href="https://github.com/tamis28"
+                    target="_blank" rel="noopener noreferrer"
+                    class="button button-primary">
+
+                    GitHub ↗
+
+                </a>
+
+                <a href="mailto:" class="button button-outline">
+                    Enviar e-mail
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <div class="footer-logo">
+        Tamires<span>.</span>
+    </div>
+
+    <p>
+        Desenvolvido com carinho por Tamires Guarizzo.
+    </p>
+
+    <a href="#inicio">
+        Voltar ao topo ↑
+    </a>
+
+</footer>
+
+
+<script src="script.js"></script>
+
 </body>
+
 </html>
